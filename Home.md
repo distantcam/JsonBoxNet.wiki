@@ -6,7 +6,7 @@ Welcome to the JsonBoxNet wiki!
 
 `JsonBoxNet` is the base package for working with https://jsonbox.io/. It provides a basic client that uses `string` for the json objects.
 
-[Docs](../JsonBoxNet)
+[API](../JsonBoxNet)
 
 # JsonBoxNet.Newtonsoft
 
@@ -14,4 +14,4 @@ Welcome to the JsonBoxNet wiki!
 
 `JsonBoxNet.Newtonsoft` had an implementation if `IJsonBox` that uses `Newtonsoft.Json` to serialize and deserialize your objects to https://jsonbox.io/
 
-[Docs](../JsonBoxNet.Newtonsoft)
+[API](../JsonBoxNet.Newtonsoft)
